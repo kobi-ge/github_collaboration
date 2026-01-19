@@ -1,4 +1,4 @@
-print("hello from kobi's world")
+print("hello from kobi's worldssssss")
 
 def greet():
-    print(intentional mistake)
+    print(intentional mistakeq)
