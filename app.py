@@ -1,4 +1,4 @@
-print("hello from kobi's worldssssss")
+print("hello from kobi's world")
 
 def greet():
     print("hi")
